@@ -1,0 +1,59 @@
+body {
+  width: 320px;
+  margin: 0;
+  padding: 0;
+  font-family: "Courier New";
+  font-size: 16px;
+}
+
+.container {
+  padding: 24px;
+}
+
+h2 {
+  margin: -5px 0 16px 0;
+  font-size: 24px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+h3 {
+  margin: 16px 0 12px 0;
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.toggle-label,
+.checkbox-label {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  gap: 10px;
+}
+
+.toggle-text,
+.checkbox-label span {
+  color: #333;
+}
+
+.divider {
+  height: 1px;
+  background: #e0e0e0;
+  margin: 16px 0;
+}
+
+.debug-option {
+  margin-bottom: 10px;
+}
+
+.debug-option:last-child {
+  margin-bottom: 0;
+}
+
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  margin: 0;
+}

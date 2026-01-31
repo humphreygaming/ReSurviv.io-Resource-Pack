@@ -1,0 +1,26 @@
+{
+  "manifest_version": 2,
+  "name": "ReSurviv.io Resource Pack",
+  "version": "1.0.0",
+  "description": "Custom sounds, music, and textures for Re-Surviv.io. Created by HumphreyGaming and Tungsten Hexafluoride.",
+  "background": {
+    "scripts": ["background.js"],
+    "persistent": true
+  },
+  "browser_action": {
+    "default_popup": "popup.html",
+    "default_title": "ReSurviv.io Resource Pack",
+    "default_icon": "icon.png"
+  },
+  "permissions": [
+    "storage",
+    "tabs",
+    "webRequest",
+    "webRequestBlocking",
+    "contextMenus",
+    "*://resurviv.biz/*"
+  ],
+  "web_accessible_resources": [
+    "audio/*"
+  ]
+}
